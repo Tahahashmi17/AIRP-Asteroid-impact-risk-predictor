@@ -1,0 +1,7 @@
+requests
+pandas
+poliastro 
+astropy 
+matplotlib
+plotly 
+numpy
